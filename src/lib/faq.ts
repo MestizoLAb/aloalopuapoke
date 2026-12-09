@@ -13,7 +13,7 @@ export const faqIt: Faq[] = [
   },
   {
     q: "Quanto costa una poke da Alo Alo?",
-    a: "Una poke “Componi la tua” parte da 12€ (Small), 14,50€ la Regular e 17€ la XL; le signature partono da 14,50€. Personalizzare non costa di più: paghi in base al formato, non a quanti ingredienti aggiungi. Sei tranquillamente sotto i 17€ per un pasto che sazia davvero, e i dolci stanno sui 5€.",
+    a: "Una poke “Componi la tua” parte da 12€ (Regular), 14,50€ la Large e 17€ la XL; le signature partono da 14,50€. Personalizzare non costa di più: paghi in base al formato, non a quanti ingredienti aggiungi. Sei tranquillamente sotto i 17€ per un pasto che sazia davvero, e i dolci stanno sui 5€.",
   },
   {
     q: "Cosa rende Alo Alo diverso dalle altre pokerie di Bologna?",
@@ -56,7 +56,7 @@ export const faqEn: Faq[] = [
   },
   {
     q: "How much does a poke cost at Alo Alo?",
-    a: "A “Build your own” poke starts at €12 (Small), €14.50 Regular and €17 XL; signatures start at €14.50. Customising doesn’t cost more: you pay by size, not by how many ingredients you add. You’re comfortably under €17 for a meal that really fills you, and desserts are around €5.",
+    a: "A “Build your own” poke starts at €12 (Regular), €14.50 Large and €17 XL; signatures start at €14.50. Customising doesn’t cost more: you pay by size, not by how many ingredients you add. You’re comfortably under €17 for a meal that really fills you, and desserts are around €5.",
   },
   {
     q: "What makes Alo Alo different from other poke shops in Bologna?",

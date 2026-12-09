@@ -43,8 +43,8 @@ export const POKE_XL = "17,00";
 export const POKE_SIGNATURE = "14,50";
 // Poke firmati per misura (xMenu): Regular 14,50 · Large +2,50 · XL +5,00.
 export const SIGNATURE_SIZES = [
-  { label: "Small", price: "14,50" },
-  { label: "Regular", price: "17,00" },
+  { label: "Regular", price: "14,50" },
+  { label: "Large", price: "17,00" },
   { label: "XL", price: "19,50" },
 ];
 
@@ -171,7 +171,7 @@ export const builderSteps: { n: number; title: Bi; note?: Bi; options: Bi[] }[] 
   {
     n: 5,
     title: { it: "Ingredienti", en: "Toppings" },
-    note: { it: "Sm 4 · Reg 5 · XL 6", en: "Sm 4 · Reg 5 · XL 6" },
+    note: { it: "Reg 4 · Lg 5 · XL 6", en: "Reg 4 · Lg 5 · XL 6" },
     options: [
       { it: "Avocado (+0,50€)", en: "Avocado (+€0.50)" },
       { it: "Cipolla marinata", en: "Marinated onion" },
