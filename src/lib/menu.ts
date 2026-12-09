@@ -43,8 +43,8 @@ export const POKE_XL = "17,00";
 export const POKE_SIGNATURE = "14,50";
 // Poke firmati per misura (xMenu): Regular 14,50 · Large +2,50 · XL +5,00.
 export const SIGNATURE_SIZES = [
-  { label: "Regular", price: "14,50" },
-  { label: "Large", price: "17,00" },
+  { label: "Small", price: "14,50" },
+  { label: "Regular", price: "17,00" },
   { label: "XL", price: "19,50" },
 ];
 
@@ -171,7 +171,7 @@ export const builderSteps: { n: number; title: Bi; note?: Bi; options: Bi[] }[] 
   {
     n: 5,
     title: { it: "Ingredienti", en: "Toppings" },
-    note: { it: "Reg 4 · Lg 5 · XL 6", en: "Reg 4 · Lg 5 · XL 6" },
+    note: { it: "Sm 4 · Reg 5 · XL 6", en: "Sm 4 · Reg 5 · XL 6" },
     options: [
       { it: "Avocado (+0,50€)", en: "Avocado (+€0.50)" },
       { it: "Cipolla marinata", en: "Marinated onion" },
@@ -233,16 +233,16 @@ export const menu: MenuCategory[] = [
     kind: "single",
     title: { it: "AvoToast", en: "AvoToast" },
     intro: {
-      it: "Pane d’orzo tostato e avocado cremoso, di mare o di terra.",
-      en: "Toasted barley bread and creamy avocado, from the sea or the land.",
+      it: "Pane artigianale tostato e avocado cremoso, di mare o di terra.",
+      en: "Toasted artisan bread and creamy avocado, from the sea or the land.",
     },
     dishes: [
       {
         id: "avo-cheese",
         name: { it: "AvoToast Cheese", en: "Cheese AvoToast" },
         desc: {
-          it: "Pane d’orzo, avocado, pomodorini, feta, coriandolo e mandorle.",
-          en: "Barley bread, avocado, cherry tomatoes, feta, coriander and almonds.",
+          it: "Pane artigianale, avocado, pomodorini, feta, coriandolo e mandorle.",
+          en: "Artisan bread, avocado, cherry tomatoes, feta, coriander and almonds.",
         },
         price: "10,00",
         img: "/img/avotoast-cheese.jpg",
@@ -252,8 +252,8 @@ export const menu: MenuCategory[] = [
         id: "avo-hummus",
         name: { it: "AvoToast Hummus", en: "Hummus AvoToast" },
         desc: {
-          it: "Pane d’orzo, hummus di ceci, rucola, ravanello, avocado, lime e semi di sesamo.",
-          en: "Barley bread, chickpea hummus, rocket, radish, avocado, lime and sesame seeds.",
+          it: "Pane artigianale, hummus di ceci, rucola, ravanello, avocado, lime e semi di sesamo.",
+          en: "Artisan bread, chickpea hummus, rocket, radish, avocado, lime and sesame seeds.",
         },
         price: "10,00",
         img: "/img/avotoast-hummus.jpg",
@@ -263,8 +263,8 @@ export const menu: MenuCategory[] = [
         id: "avo-chicken",
         name: { it: "AvoToast Chicken", en: "Chicken AvoToast" },
         desc: {
-          it: "Pane d’orzo, avocado, pollo, feta, cavolo rosso e noci.",
-          en: "Barley bread, avocado, chicken, feta, red cabbage and walnuts.",
+          it: "Pane artigianale, avocado, pollo, feta, cavolo rosso e noci.",
+          en: "Artisan bread, avocado, chicken, feta, red cabbage and walnuts.",
         },
         price: "11,00",
         img: "/img/avotoast-chicken.jpg",
@@ -273,8 +273,8 @@ export const menu: MenuCategory[] = [
         id: "avo-passion",
         name: { it: "AvoToast Passion", en: "Passion AvoToast" },
         desc: {
-          it: "Pane d’orzo, avocado, spinacino, salmone marinato finocchietto e pepe rosa, passion fruit, scaglie di cocco e sesamo.",
-          en: "Barley bread, avocado, baby spinach, wild fennel & pink-pepper marinated salmon, passion fruit, coconut flakes and sesame.",
+          it: "Pane artigianale, avocado, spinacino, salmone marinato finocchietto e pepe rosa, passion fruit, scaglie di cocco e sesamo.",
+          en: "Artisan bread, avocado, baby spinach, wild fennel & pink-pepper marinated salmon, passion fruit, coconut flakes and sesame.",
         },
         price: "12,00",
         img: "/img/avotoast-passion.jpg",
