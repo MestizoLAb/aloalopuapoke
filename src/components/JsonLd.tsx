@@ -61,7 +61,7 @@ export default function JsonLd() {
       {
         "@type": "OpeningHoursSpecification",
         dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        opens: "18:30",
+        opens: "19:00",
         closes: "22:00",
       },
     ],

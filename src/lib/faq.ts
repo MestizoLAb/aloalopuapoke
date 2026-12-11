@@ -33,7 +33,7 @@ export const faqIt: Faq[] = [
   },
   {
     q: "A che ora posso ordinare poke a pranzo e a cena a Bologna?",
-    a: "Da lunedì a sabato siamo attivi a pranzo (11:30–15:00) e a cena (18:30–22:00), gli orari in cui una pausa buona serve davvero; la domenica siamo chiusi. Asporto e consegna seguono gli stessi orari, e puoi anche ordinare in anticipo: prepariamo per l’ora che ci indichi tu.",
+    a: "Da lunedì a sabato siamo attivi a pranzo (11:30–15:00) e a cena (19:00–22:00), gli orari in cui una pausa buona serve davvero; la domenica siamo chiusi. Asporto e consegna seguono gli stessi orari, e puoi anche ordinare in anticipo: prepariamo per l’ora che ci indichi tu.",
   },
   {
     q: "Le poke di Alo Alo vanno bene se sto attenta alla linea?",
@@ -76,7 +76,7 @@ export const faqEn: Faq[] = [
   },
   {
     q: "What time can I order poke for lunch and dinner in Bologna?",
-    a: "Monday to Saturday we’re open for lunch (11:30–15:00) and dinner (18:30–22:00), the moments when a good break really matters; on Sunday we’re closed. Takeaway and delivery follow the same hours, and you can order ahead: we prepare it for the time you tell us.",
+    a: "Monday to Saturday we’re open for lunch (11:30–15:00) and dinner (19:00–22:00), the moments when a good break really matters; on Sunday we’re closed. Takeaway and delivery follow the same hours, and you can order ahead: we prepare it for the time you tell us.",
   },
   {
     q: "Are Alo Alo’s poke good if I’m watching my weight?",

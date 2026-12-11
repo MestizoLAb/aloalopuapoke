@@ -14,11 +14,11 @@ export const info = {
   maps: "https://maps.google.com/?q=Via+Filippo+Schiassi+32a+Bologna",
   hours: {
     it: [
-      { d: "Lun – Sab", h: "11:30 – 15:00 · 18:30 – 22:00" },
+      { d: "Lun – Sab", h: "11:30 – 15:00 · 19:00 – 22:00" },
       { d: "Domenica", h: "Chiuso" },
     ],
     en: [
-      { d: "Mon – Sat", h: "11:30 – 15:00 · 18:30 – 22:00" },
+      { d: "Mon – Sat", h: "11:30 – 15:00 · 19:00 – 22:00" },
       { d: "Sunday", h: "Closed" },
     ],
   },
